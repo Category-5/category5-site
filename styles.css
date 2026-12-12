@@ -664,19 +664,17 @@ a { color: inherit; }
       --logo-color: light-dark(#D4920F, #FFB020);
     }
 
+    /* Encore's and SetCheck's marks are multi-color tiles, so they show as
+       images rather than single-color masks */
+    &.log-entry__logo--encore,
     &.log-entry__logo--setcheck {
-      --logo: url("/assets/images/setcheck-logo.svg");
-      --logo-color: #8775FF;
-      --logo-size: 46%;
-    }
-
-    /* Encore's identifier is a two-color tile, so it shows as an image
-       rather than a single-color mask */
-    &.log-entry__logo--encore {
-      background: url("/assets/images/encore-mark.svg") no-repeat center / 40%;
+      background: var(--logo) no-repeat center / 40%;
       -webkit-mask: none;
       mask: none;
     }
+
+    &.log-entry__logo--encore { --logo: url("/assets/images/encore-mark.svg"); }
+    &.log-entry__logo--setcheck { --logo: url("/assets/images/setcheck-mark.svg"); }
   }
 
   /* Hover on the dial, or keyboard focus on the entry's link */
