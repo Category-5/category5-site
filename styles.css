@@ -670,9 +670,12 @@ a { color: inherit; }
       --logo-size: 46%;
     }
 
+    /* Encore's identifier is a two-color tile, so it shows as an image
+       rather than a single-color mask */
     &.log-entry__logo--encore {
-      --logo: url("/assets/images/encore-mark.svg");
-      --logo-color: var(--ink);
+      background: url("/assets/images/encore-mark.svg") no-repeat center / 40%;
+      -webkit-mask: none;
+      mask: none;
     }
   }
 
