@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — Against the Machines</title>
+  <meta name="description" content="Help with Against the Machines, an iPhone game by Category5.">
+  <meta name="author" content="Category5">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="canonical" href="https://category5.co/machines/support.html">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="page-machines">
+
+  <nav class="nav" aria-label="Primary">
+    <div class="nav__left">
+      <a href="/" class="nav__brand" aria-label="Category5 home">
+        <span class="brand-logo"></span>
+      </a>
+      <button type="button" class="nav__coords" aria-label="Toggle station coordinates">35.78&deg; N, 78.64&deg; W</button>
+    </div>
+    <button type="button" class="nav__hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__hamburger-bars" aria-hidden="true"></span>
+    </button>
+
+    <div class="nav__menu" id="nav-menu">
+      <div class="nav__menu-inner">
+        <a href="/about.html" class="nav__action">About</a>
+        <a href="mailto:hello@category5.co" class="nav__action nav__action--cta">Send a signal</a>
+        <button type="button" class="theme-toggle nav__action" aria-label="Switch to dark mode">
+          <span class="theme-toggle__label">Dark mode</span>
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true"></span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <p class="kicker">Against the Machines</p>
+    <h1 class="page-header__headline">Support</h1>
+    <p class="page-header__lede">Stuck, found a bug, or lost a purchase? Email <a href="mailto:hello@category5.co">hello@category5.co</a>. Tell us your iPhone model and what happened.</p>
+  </header>
+
+  <section class="why" aria-labelledby="restore">
+    <div class="why__head">
+      <h2 id="restore" class="why__headline">Restore your purchase</h2>
+    </div>
+    <div class="why__body">
+      <p class="why__lede">On the title screen, tap Unlock Full Game, then Restore. Use the same Apple Account you bought it with. If a family member bought it, turn on Family Sharing for purchases.</p>
+    </div>
+  </section>
+
+  <section class="why" aria-labelledby="refund">
+    <div class="why__head">
+      <h2 id="refund" class="why__headline">Get a refund</h2>
+    </div>
+    <div class="why__body">
+      <p class="why__lede">Apple handles refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="why" aria-labelledby="progress">
+    <div class="why__head">
+      <h2 id="progress" class="why__headline">Your progress</h2>
+    </div>
+    <div class="why__body">
+      <p class="why__lede">Progress is saved on your phone. Deleting the game deletes it, and it doesn&rsquo;t move between devices on its own. Your purchase isn&rsquo;t affected.</p>
+    </div>
+  </section>
+
+  <section class="why" aria-labelledby="needs">
+    <div class="why__head">
+      <h2 id="needs" class="why__headline">What you need</h2>
+    </div>
+    <div class="why__body">
+      <p class="why__lede">An iPhone with iOS 18 or later. You only need a connection to buy or restore the full game.</p>
+    </div>
+  </section>
+
+  <section class="why" aria-labelledby="privacy">
+    <div class="why__head">
+      <h2 id="privacy" class="why__headline">Privacy</h2>
+    </div>
+    <div class="why__body">
+      <p class="why__lede">The game doesn&rsquo;t collect any data about you. Read the <a href="/machines/privacy.html">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="brand-logo brand-logo--small" role="img" aria-label="Category5"></span>
+      <span class="footer__copy">&copy; 2026</span>
+    </div>
+    <p class="footer__faith">Romans 6:23</p>
+    <a href="mailto:hello@category5.co" class="footer__mail">hello@category5.co</a>
+  </footer>
+
+  <script src="/theme.js" defer></script>
+</body>
+</html>
